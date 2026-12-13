@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Articulus C++ Assignment – Interactive Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <span class="badge">C++ / OpenGL Assignment Demo</span>
+      <h1>Articulus Software Engineer (C++)</h1>
+    </div>
+    <div class="topbar-right">
+      <a class="gh-link" href="https://github.com/sabihanjum/Articulus_Cpp_Assignment" target="_blank" rel="noopener">
+        View C++ Source on GitHub
+      </a>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="canvas-panel">
+      <div class="mode-tabs" role="tablist">
+        <button class="tab active" data-mode="problem1" role="tab" aria-selected="true">
+          Problem 1: Circle Rasterization
+        </button>
+        <button class="tab" data-mode="problem2" role="tab" aria-selected="false">
+          Problem 2: Best-Fit Circle
+        </button>
+        <button class="tab" data-mode="extracredit" role="tab" aria-selected="false">
+          Extra Credit: Best-Fit Ellipse
+        </button>
+      </div>
+
+      <div class="canvas-frame">
+        <canvas id="gridCanvas" width="600" height="600"></canvas>
+      </div>
+
+      <div id="statusBanner" class="status-banner">
+        Click and drag anywhere on the 20×20 grid to draw a circle.
+      </div>
+    </section>
+
+    <aside class="info-panel">
+      <div class="card">
+        <h2 id="modeTitle">Problem 1 – Circle Rasterization</h2>
+        <p id="modeDesc" class="muted"></p>
+
+        <div class="controls-row">
+          <button id="btnActionPrimary" class="btn btn-primary hidden">Fit (G)</button>
+          <button id="btnReset" class="btn btn-secondary">Clear / Reset (C)</button>
+        </div>
+
+        <div id="presetsBlock" class="presets hidden">
+          <div class="presets-label">Quick Test Presets</div>
+          <div id="presetButtons" class="preset-buttons"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Live Telemetry (Logical Grid Space [0, 19]²)</h3>
+        <dl class="metrics" id="metricsList"></dl>
+      </div>
+
+      <div class="card">
+        <h3>Algorithm Summary</h3>
+        <div id="algoSummary" class="algo-text"></div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

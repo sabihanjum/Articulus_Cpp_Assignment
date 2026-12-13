@@ -106,10 +106,34 @@ Run `bin\Release\Tests\Tests.exe` to execute the C++ algorithm unit test suite c
 
 ---
 
+## Live Interactive Web Demo (Render Free Static Site)
+
+Because Render hosts web applications rather than native Win32 OpenGL `.exe` binaries, an interactive browser demo (`web_demo/`) mirroring the exact C++ algorithms is included alongside `render.yaml` for zero-cost hosting on Render's Free Static Site tier (no cold-start sleep):
+
+1. Sign in to [Render](https://render.com) with your GitHub account.
+2. Click **New + → Blueprint** (or **Static Site**), select `sabihanjum/Articulus_Cpp_Assignment`.
+3. Render automatically reads `render.yaml` (`runtime: static`, `staticPublishPath: ./web_demo`) and publishes your live demo URL.
+
+---
+
+## Recording a Submission Video on Windows
+
+1. Build and launch the three Release executables from `bin\Release\`:
+   - `Problem1_CircleRasterization.exe`
+   - `Problem2_BestFitCircle.exe`
+   - `ExtraCredit_BestFitEllipse.exe`
+2. Press **`Win + Shift + S`** and choose **Record** in Windows Snipping Tool (or **`Win + Alt + R`** in Xbox Game Bar).
+3. Record a 45–60 second walkthrough:
+   - **Problem 1:** Show initial 20×20 gray grid → click & drag to draw a circle → release to show blue grid points, thick blue original circle, thin red inner/outer circles → drag a second circle to show reset.
+   - **Problem 2:** Toggle points between gray/blue → press **`G`** for best-fit circle → press **`C`** to reset → test an invalid case (e.g., 2 points or collinear line) to show safe handling.
+   - **Extra Credit:** Select rotated ellipse points → press **`G`** to display the fitted rotated ellipse → press **`C`** to reset.
+
+---
+
 ## Documentation & Limitations
 
 - Detailed mathematical derivations and complexity analysis are in [Documentation/Algorithm_Explanation.md](Documentation/Algorithm_Explanation.md).
 - Build and unit-test verification results are recorded in [Documentation/Testing_Report.md](Documentation/Testing_Report.md).
 - **Known Limitations:**
-  - Links against the supplied 32-bit `glut32.lib` / `glut32.dll`, so builds target **Win32** (`x86`).
-  - GUI interactive rendering was tested in a headless/non-interactive Windows session where window creation succeeded, while physical mouse-drag visual inspection should be performed on an interactive desktop.
+  - Native C++ executables link against the supplied 32-bit `glut32.lib` / `glut32.dll`, so Visual Studio builds target **Win32** (`x86`).
+
