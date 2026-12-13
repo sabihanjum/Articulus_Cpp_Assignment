@@ -1,0 +1,24 @@
+# Build outputs and Visual Studio artifacts
+bin/
+build/
+.vs/
+Debug/
+Release/
+x64/
+ipch/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.db
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+*.obj
+*.pdb
+*.ilk
+*.iobj
+*.ipdb
+*.tlog
+*.lastbuildstate
+*.log
